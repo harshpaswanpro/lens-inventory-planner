@@ -1,0 +1,4 @@
+,fill_rate,value_fill,missed_value,stock_value,skus_short,stockout_days,orders
+Current rule (30-45 days for every blank),0.9887,0.9669,748683.0,5848932.7582,33.0,198.0,620.0
+"Planned, 97% for every blank",0.9907,0.9901,224979.0,5493364.0549,21.0,51.0,412.0
+"Planned by class (A 95%, B 97%, C 99%)",0.9877,0.9908,207867.0,5323661.8681,19.0,59.0,410.0

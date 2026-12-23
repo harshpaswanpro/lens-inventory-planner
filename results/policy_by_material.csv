@@ -1,0 +1,13 @@
+policy,material,fill_rate,stock_value
+Current rule (30-45 days for every blank),CR-39 1.50,1.0,1501083.6923
+Current rule (30-45 days for every blank),High-index 1.67,0.9675,1640617.8462
+Current rule (30-45 days for every blank),High-index 1.74,0.9065,996600.8242
+Current rule (30-45 days for every blank),Polycarbonate 1.59,1.0,1710630.3956
+"Planned, 97% for every blank",CR-39 1.50,0.9941,652225.2527
+"Planned, 97% for every blank",High-index 1.67,0.9864,1928855.0769
+"Planned, 97% for every blank",High-index 1.74,0.9955,1887063.4615
+"Planned, 97% for every blank",Polycarbonate 1.59,0.9863,1025220.2637
+"Planned by class (A 95%, B 97%, C 99%)",CR-39 1.50,0.9892,637058.1758
+"Planned by class (A 95%, B 97%, C 99%)",High-index 1.67,0.9936,1903635.2308
+"Planned by class (A 95%, B 97%, C 99%)",High-index 1.74,0.9917,1777211.5385
+"Planned by class (A 95%, B 97%, C 99%)",Polycarbonate 1.59,0.9813,1005756.9231
