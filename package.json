@@ -1,0 +1,1 @@
+{"name":"lens-inventory-planner","private":true,"type":"module","scripts":{"build":"node web/build.mjs"},"devDependencies":{"esbuild":"^0.25.0","three":"^0.170.0"}}
